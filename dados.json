@@ -103,7 +103,7 @@
         {
           "id": 72,
           "name": "Considerações Finais",
-          "duration": 600,
+          "duration": 900,
           "realEnd": ""
         }
       ]
@@ -211,11 +211,11 @@
         {
           "id": 36,
           "name": "Considerações Finais",
-          "duration": 600,
+          "duration": 900,
           "realEnd": ""
         }
       ]
     }
   ],
-  "currentTab": 1
+  "currentTab": 0
 }
