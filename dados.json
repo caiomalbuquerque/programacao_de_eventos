@@ -11,6 +11,18 @@
           "realEnd": ""
         },
         {
+          "id": 60,
+          "name": "Hospital da Criança do Recife",
+          "duration": 2400,
+          "realEnd": ""
+        },
+        {
+          "id": 62,
+          "name": "Hospital Eduardo Campos da Pessoa Idosa",
+          "duration": 2400,
+          "realEnd": ""
+        },
+        {
           "id": 57,
           "name": "Diretoria de Recursos Humanos",
           "duration": 1200,
@@ -23,15 +35,9 @@
           "realEnd": ""
         },
         {
-          "id": 60,
-          "name": "Hospital da Criança do Recife",
+          "id": 65,
+          "name": "Hospital Alfa",
           "duration": 2400,
-          "realEnd": ""
-        },
-        {
-          "id": 56,
-          "name": "NIO",
-          "duration": 600,
           "realEnd": ""
         },
         {
@@ -41,26 +47,8 @@
           "realEnd": ""
         },
         {
-          "id": 62,
-          "name": "Hospital Eduardo Campos da Pessoa Idosa",
-          "duration": 2400,
-          "realEnd": ""
-        },
-        {
-          "id": 65,
-          "name": "Hospital Alfa",
-          "duration": 2400,
-          "realEnd": ""
-        },
-        {
-          "id": 66,
-          "name": "Almoço",
-          "duration": 2700,
-          "realEnd": ""
-        },
-        {
-          "id": 67,
-          "name": "Ensino e Pesquisa",
+          "id": 64,
+          "name": "Tecnologia da Informação",
           "duration": 1200,
           "realEnd": ""
         },
@@ -71,9 +59,15 @@
           "realEnd": ""
         },
         {
-          "id": 64,
-          "name": "Tecnologia da Informação",
+          "id": 67,
+          "name": "Ensino e Pesquisa",
           "duration": 1200,
+          "realEnd": ""
+        },
+        {
+          "id": 66,
+          "name": "Almoço",
+          "duration": 2700,
           "realEnd": ""
         },
         {
@@ -119,14 +113,20 @@
           "realEnd": ""
         },
         {
-          "id": 25,
-          "name": "Diretoria de Recursos Humanos",
-          "duration": 1200,
+          "id": 29,
+          "name": "UPAE Mustardinha",
+          "duration": 2100,
           "realEnd": ""
         },
         {
-          "id": 27,
-          "name": "Diretoria de Atendimento",
+          "id": 21,
+          "name": "UPAE Ibura",
+          "duration": 2100,
+          "realEnd": ""
+        },
+        {
+          "id": 25,
+          "name": "Diretoria de Recursos Humanos",
           "duration": 1200,
           "realEnd": ""
         },
@@ -134,6 +134,12 @@
           "id": 22,
           "name": "UPAE Carpina",
           "duration": 2100,
+          "realEnd": ""
+        },
+        {
+          "id": 27,
+          "name": "Diretoria de Atendimento",
+          "duration": 1200,
           "realEnd": ""
         },
         {
@@ -161,12 +167,6 @@
           "realEnd": ""
         },
         {
-          "id": 29,
-          "name": "UPAE Mustardinha",
-          "duration": 2100,
-          "realEnd": ""
-        },
-        {
           "id": 32,
           "name": "UPA São Lourenço da Mata",
           "duration": 2100,
@@ -176,12 +176,6 @@
           "id": 30,
           "name": "Almoço",
           "duration": 2700,
-          "realEnd": ""
-        },
-        {
-          "id": 21,
-          "name": "UPAE Ibura",
-          "duration": 2100,
           "realEnd": ""
         },
         {
@@ -217,5 +211,5 @@
       ]
     }
   ],
-  "currentTab": 0
+  "currentTab": 1
 }
