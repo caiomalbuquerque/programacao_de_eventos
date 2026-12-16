@@ -89,9 +89,15 @@
           "realEnd": ""
         },
         {
+          "id": 75,
+          "name": "NIO",
+          "duration": 1200,
+          "realEnd": ""
+        },
+        {
           "id": 72,
           "name": "Considerações Finais - NIO",
-          "duration": 1200,
+          "duration": 900,
           "realEnd": ""
         }
       ]
@@ -197,6 +203,12 @@
           "realEnd": ""
         },
         {
+          "id": 76,
+          "name": "NIO",
+          "duration": 1200,
+          "realEnd": ""
+        },
+        {
           "id": 36,
           "name": "Considerações Finais",
           "duration": 900,
@@ -205,5 +217,5 @@
       ]
     }
   ],
-  "currentTab": 0
+  "currentTab": 1
 }
