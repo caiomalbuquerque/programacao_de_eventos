@@ -20,23 +20,11 @@
           "id": 57,
           "name": "Diretoria de Recursos Humanos",
           "duration": 1200,
-          "realEnd": ""
+          "realEnd": "10:20:00"
         },
         {
           "id": 65,
           "name": "Hospital Alfa",
-          "duration": 2400,
-          "realEnd": ""
-        },
-        {
-          "id": 59,
-          "name": "Compliance + Gerenciamento de Risco",
-          "duration": 1200,
-          "realEnd": ""
-        },
-        {
-          "id": 68,
-          "name": "Hospital Dom Helder Câmara",
           "duration": 2400,
           "realEnd": ""
         },
@@ -50,6 +38,12 @@
           "id": 67,
           "name": "Superintendência de Administração e Finanças",
           "duration": 1200,
+          "realEnd": ""
+        },
+        {
+          "id": 68,
+          "name": "Hospital Dom Helder Câmara",
+          "duration": 2400,
           "realEnd": ""
         },
         {
@@ -83,8 +77,8 @@
           "realEnd": ""
         },
         {
-          "id": 69,
-          "name": "Superintendência da Qualidade",
+          "id": 59,
+          "name": "Compliance + Gerenciamento de Risco",
           "duration": 1200,
           "realEnd": ""
         },
