@@ -44,12 +44,12 @@
           "id": 68,
           "name": "Hospital Dom Helder Câmara",
           "duration": 2100,
-          "realEnd": ""
+          "realEnd": "12:20:00"
         },
         {
           "id": 66,
           "name": "Almoço",
-          "duration": 2700,
+          "duration": 2400,
           "realEnd": ""
         },
         {
@@ -90,7 +90,7 @@
         },
         {
           "id": 72,
-          "name": "Considerações Finais",
+          "name": "Considerações Finais - NIO",
           "duration": 1200,
           "realEnd": ""
         }
