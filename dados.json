@@ -11,26 +11,14 @@
           "realEnd": ""
         },
         {
-          "id": 60,
-          "name": "Hospital da Criança do Recife",
-          "duration": 2400,
-          "realEnd": ""
-        },
-        {
-          "id": 62,
-          "name": "Hospital Eduardo Campos da Pessoa Idosa",
-          "duration": 2400,
+          "id": 58,
+          "name": "Diretoria de Atendimento",
+          "duration": 1200,
           "realEnd": ""
         },
         {
           "id": 57,
           "name": "Diretoria de Recursos Humanos",
-          "duration": 1200,
-          "realEnd": ""
-        },
-        {
-          "id": 58,
-          "name": "Diretoria de Atendimento",
           "duration": 1200,
           "realEnd": ""
         },
@@ -44,6 +32,18 @@
           "id": 59,
           "name": "Compliance + Gerenciamento de Risco",
           "duration": 1200,
+          "realEnd": ""
+        },
+        {
+          "id": 60,
+          "name": "Hospital da Criança do Recife",
+          "duration": 2400,
+          "realEnd": ""
+        },
+        {
+          "id": 62,
+          "name": "Hospital Eduardo Campos da Pessoa Idosa",
+          "duration": 2400,
           "realEnd": ""
         },
         {
