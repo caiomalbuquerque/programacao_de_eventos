@@ -50,25 +50,25 @@
           "id": 66,
           "name": "Almoço",
           "duration": 2400,
-          "realEnd": ""
+          "realEnd": "13:00:00"
         },
         {
           "id": 71,
           "name": "Hospital Miguel Arraes",
           "duration": 2100,
-          "realEnd": ""
+          "realEnd": "13:30:00"
         },
         {
           "id": 70,
           "name": "Ensino e Pesquisa",
           "duration": 1200,
-          "realEnd": ""
+          "realEnd": "14:05:00"
         },
         {
           "id": 60,
           "name": "Hospital da Criança do Recife",
           "duration": 2100,
-          "realEnd": ""
+          "realEnd": "14:45:00"
         },
         {
           "id": 62,
