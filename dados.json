@@ -38,7 +38,7 @@
           "id": 67,
           "name": "Superintendência de Administração e Finanças",
           "duration": 1200,
-          "realEnd": ""
+          "realEnd": "11:45:00"
         },
         {
           "id": 68,
@@ -182,12 +182,6 @@
           "id": 74,
           "name": "UPAE Petrolina",
           "duration": 2400,
-          "realEnd": ""
-        },
-        {
-          "id": 33,
-          "name": "Superintendência da Qualidade",
-          "duration": 1200,
           "realEnd": ""
         },
         {
