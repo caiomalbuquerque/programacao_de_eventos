@@ -74,13 +74,13 @@
           "id": 62,
           "name": "Hospital Eduardo Campos da Pessoa Idosa",
           "duration": 2100,
-          "realEnd": ""
+          "realEnd": "15:20:00"
         },
         {
           "id": 59,
           "name": "Compliance + Gerenciamento de Risco",
           "duration": 1200,
-          "realEnd": ""
+          "realEnd": "15:45:00"
         },
         {
           "id": 73,
@@ -217,5 +217,5 @@
       ]
     }
   ],
-  "currentTab": 1
+  "currentTab": 0
 }
