@@ -140,13 +140,13 @@
           "id": 27,
           "name": "Diretoria de Atendimento",
           "duration": 1200,
-          "realEnd": ""
+          "realEnd": "11:05:00"
         },
         {
           "id": 23,
           "name": "Compliance + Gerenciamento de Risco",
           "duration": 1200,
-          "realEnd": ""
+          "realEnd": "11:30:00"
         },
         {
           "id": 24,
@@ -161,6 +161,12 @@
           "realEnd": ""
         },
         {
+          "id": 30,
+          "name": "Almoço",
+          "duration": 2700,
+          "realEnd": ""
+        },
+        {
           "id": 28,
           "name": "Tecnologia da Informação",
           "duration": 1200,
@@ -170,12 +176,6 @@
           "id": 32,
           "name": "UPA São Lourenço da Mata",
           "duration": 1800,
-          "realEnd": ""
-        },
-        {
-          "id": 30,
-          "name": "Almoço",
-          "duration": 2700,
           "realEnd": ""
         },
         {
