@@ -122,13 +122,13 @@
           "id": 21,
           "name": "UPAE Ibura",
           "duration": 1800,
-          "realEnd": ""
+          "realEnd": "09:30:00"
         },
         {
           "id": 25,
           "name": "Diretoria de Recursos Humanos",
           "duration": 1200,
-          "realEnd": ""
+          "realEnd": "10:10:00"
         },
         {
           "id": 22,
@@ -188,6 +188,12 @@
           "id": 74,
           "name": "UPAE Petrolina",
           "duration": 1800,
+          "realEnd": ""
+        },
+        {
+          "id": 77,
+          "name": "Diretoria de Cuidados Ambulatoriais",
+          "duration": 1200,
           "realEnd": ""
         },
         {
