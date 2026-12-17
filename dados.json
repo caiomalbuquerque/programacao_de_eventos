@@ -164,31 +164,31 @@
           "id": 30,
           "name": "Almoço",
           "duration": 3000,
-          "realEnd": ""
+          "realEnd": "13:05:00"
         },
         {
           "id": 28,
           "name": "Tecnologia da Informação",
           "duration": 1200,
-          "realEnd": ""
+          "realEnd": "13:30:00"
         },
         {
           "id": 32,
           "name": "UPA São Lourenço da Mata",
           "duration": 1800,
-          "realEnd": ""
+          "realEnd": "13:55:00"
         },
         {
           "id": 31,
           "name": "Ensino e Pesquisa",
           "duration": 1200,
-          "realEnd": ""
+          "realEnd": "14:25:00"
         },
         {
           "id": 74,
           "name": "UPAE Petrolina",
           "duration": 1800,
-          "realEnd": ""
+          "realEnd": "14:40:00"
         },
         {
           "id": 77,
