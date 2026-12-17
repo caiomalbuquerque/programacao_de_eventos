@@ -115,13 +115,13 @@
         {
           "id": 29,
           "name": "UPAE Mustardinha",
-          "duration": 2100,
+          "duration": 1800,
           "realEnd": ""
         },
         {
           "id": 21,
           "name": "UPAE Ibura",
-          "duration": 2100,
+          "duration": 1800,
           "realEnd": ""
         },
         {
@@ -133,7 +133,7 @@
         {
           "id": 22,
           "name": "UPAE Carpina",
-          "duration": 2100,
+          "duration": 1800,
           "realEnd": ""
         },
         {
@@ -151,13 +151,13 @@
         {
           "id": 24,
           "name": "UPAE Garanhuns",
-          "duration": 2100,
+          "duration": 1800,
           "realEnd": ""
         },
         {
           "id": 26,
           "name": "UPAE Salgueiro",
-          "duration": 2100,
+          "duration": 1800,
           "realEnd": ""
         },
         {
@@ -169,7 +169,7 @@
         {
           "id": 32,
           "name": "UPA São Lourenço da Mata",
-          "duration": 2100,
+          "duration": 1800,
           "realEnd": ""
         },
         {
@@ -187,7 +187,7 @@
         {
           "id": 74,
           "name": "UPAE Petrolina",
-          "duration": 2400,
+          "duration": 1800,
           "realEnd": ""
         },
         {
@@ -199,7 +199,7 @@
         {
           "id": 35,
           "name": "UPAE Escada",
-          "duration": 2100,
+          "duration": 1800,
           "realEnd": ""
         },
         {
@@ -217,5 +217,5 @@
       ]
     }
   ],
-  "currentTab": 0
+  "currentTab": 1
 }
